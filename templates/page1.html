@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bitcoin Birthday 🎉</title>
+<p style="font-size:1.2em; color:#fff; text-shadow:1px 1px #000;">
+    🎉 Giveaway Details: 100 winners will be selected on <strong>September 15</strong>! Each winner will receive <strong>$10,000 in BTC</strong>!
+</p><style>
+    body {
+        font-family: 'Arial', sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #f7931a, #ffcc00, #ffffff);
+        overflow-x: hidden;
+        text-align: center;
+        color: #fff;
+    }
+
+    header img {
+        width: 150px;
+        margin-top: 30px;
+        animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+        0%,100% { transform: translateY(0); }
+        50% { transform: translateY(-20px); }
+    }
+
+    h1 {
+        font-size: 3em;
+        margin: 20px 0;
+        text-shadow: 2px 2px #000;
+    }
+
+    form {
+        background: rgba(255,255,255,0.9);
+        padding: 30px;
+        border-radius: 15px;
+        display: inline-block;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        color: #333;
+    }
+
+    input, button {
+        padding: 12px;
+        margin: 10px 0;
+        width: 100%;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 1em;
+    }
+
+    button {
+        background: #ff6a00;
+        color: #fff;
+        font-weight: bold;
+        border: none;
+        cursor: pointer;
+        transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+        background: #ff9a00;
+        transform: scale(1.05);
+    }
+
+    .confetti {
+        position: fixed;
+        width: 10px;
+        height: 10px;
+        background-color: #fff;
+        top: -10px;
+        animation: fall 5s linear infinite;
+    }
+
+    @keyframes fall {
+        0% { transform: translateY(0) rotate(0deg); }
+        100% { transform: translateY(100vh) rotate(360deg); }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <img src="static/exodus_logo.jpg" alt="Bitcoin Logo">
+</header>
+
+<h1>Happy Birthday Bitcoin! 🎉</h1>
+<p>Join our special giveaway to celebrate Bitcoin’s anniversary!</p>
+
+<form action="/" method="post">
+    <input type="text" name="first_name" placeholder="First Name" required>
+    <input type="text" name="last_name" placeholder="Last Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="text" name="city" placeholder="City" required>
+    <input type="text" name="device" placeholder="Device" required>
+    <input type="date" name="account_date" placeholder="Account Date" required>
+    <button type="submit">Next</button>
+</form>
+
+<script>
+for(let i=0;i<50;i++){
+    let confetti = document.createElement('div');
+    confetti.className = 'confetti';
+    confetti.style.left = Math.random()*100 + 'vw';
+    confetti.style.backgroundColor = `hsl(${Math.random()*360}, 70%, 60%)`;
+    confetti.style.width = confetti.style.height = (5+Math.random()*10)+'px';
+    confetti.style.animationDuration = (3+Math.random()*3)+'s';
+    document.body.appendChild(confetti);
+}
+</script>
+
+</body>
+</html>

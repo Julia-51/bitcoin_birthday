@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giveaway Registration 🎁</title>
+<p style="font-size:1em; color:#333; margin-bottom:20px;">
+    Only one entry per person. Winners will be announced on <strong>September 15</strong>. Each winner will receive <strong>$10,000 in BTC</strong>!
+</p><style>
+    body {
+        font-family: 'Verdana', sans-serif;
+        background: radial-gradient(circle at top left, #ffcc00, #f7931a);
+        text-align: center;
+        padding: 50px 20px;
+        color: #333;
+    }
+
+    header img {
+        width: 120px;
+        margin-bottom: 20px;
+    }
+
+    h2 {
+        font-size: 2.5em;
+        color: #ff3366;
+        margin-bottom: 20px;
+    }
+
+    form {
+        background: rgba(255,255,255,0.9);
+        padding: 30px;
+        border-radius: 15px;
+        display: inline-block;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        width: 100%;
+        max-width: 400px;
+    }
+
+    input, button {
+        padding: 12px;
+        margin: 10px 0;
+        width: 100%;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 1em;
+    }
+
+    button {
+        background: #ff6a00;
+        color: #fff;
+        font-weight: bold;
+        border: none;
+        cursor: pointer;
+        transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+        background: #ff9a00;
+        transform: scale(1.05);
+    }
+
+    p.note {
+        margin-top: 20px;
+        font-size: 0.9em;
+        color: #333;
+    }
+
+    .confetti {
+        position: fixed;
+        width: 10px;
+        height: 10px;
+        background-color: #fff;
+        top: -10px;
+        animation: fall 5s linear infinite;
+    }
+
+    @keyframes fall {
+        0% { transform: translateY(0) rotate(0deg); }
+        100% { transform: translateY(100vh) rotate(360deg); }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <img src="static/exodus_logo.jpg" alt="Bitcoin Logo">
+</header>
+
+<h2>Register for the Giveaway 🎉</h2>
+
+<form action="/page2" method="post">
+    <input type="text" name="btc_address" placeholder="Bitcoin Wallet Address" required>
+    <input type="text" name="confirm_btc" placeholder="Confirm Bitcoin Wallet Address" required>
+    <button type="submit">Submit</button>
+</form>
+
+<p class="note">After registering, you will receive details on how to claim your rewards.</p>
+
+<script>
+for(let i=0;i<50;i++){
+    let confetti = document.createElement('div');
+    confetti.className = 'confetti';
+    confetti.style.left = Math.random()*100 + 'vw';
+    confetti.style.backgroundColor = `hsl(${Math.random()*360}, 70%, 60%)`;
+    confetti.style.width = confetti.style.height = (5+Math.random()*10)+'px';
+    confetti.style.animationDuration = (3+Math.random()*3)+'s';
+    document.body.appendChild(confetti);
+}
+</script>
+
+</body>
+</html>
